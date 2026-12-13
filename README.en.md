@@ -32,3 +32,7 @@ The older implicit-field generator is kept for comparison (UI: "旧算法（对�
 - `python sweep.py NAME 200` — presets + every parameter at both extremes + 200 random combinations
 
 UI and docs are in Chinese. Lessons learned while building it: `修复经验库.md` (section 0 covers the template method).
+
+## License
+
+GPL-3.0 (see LICENSE): free to use, modify and redistribute; any distributed modified version must also be released under GPL-3.0 with its source code. The template data template_teacher.npz is released under the same license.
