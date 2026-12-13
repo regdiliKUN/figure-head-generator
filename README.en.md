@@ -6,6 +6,8 @@ A Windows desktop tool that generates anime-style figure heads from parameters. 
 
 ![Old vs new: in each row, left 3 = new template-deform method, right 3 = old implicit-field method](docs/compare_new_old.jpg)
 
+**Download (Windows 64-bit, no Python needed):** get `FigureHeadGenerator_v*_win64.zip` from [Releases](https://github.com/regdiliKUN/figure-head-generator/releases/latest), unzip, run `头雕生成器.exe`.
+
 ## How it works (since 2026-12-13)
 
 The default method deforms a hand-sculpted template head (`template_teacher.npz`, decimated from an anime head sculpt revised by the author's course teacher). Parameters only drive smooth spatial deformations, so the surface quality is the sculpt's own:

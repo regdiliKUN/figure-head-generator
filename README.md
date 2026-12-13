@@ -6,6 +6,8 @@
 
 ![新旧算法对比：每行左 3 为新版（模板变形），右 3 为旧版（隐式场）](docs/compare_new_old.jpg)
 
+**下载（Windows 64 位，免装 Python）**：[Releases](https://github.com/regdiliKUN/figure-head-generator/releases/latest) 里下 `FigureHeadGenerator_v*_win64.zip`，解压后双击 `头雕生成器.exe`。
+
 > 模板头：template_teacher.npz 由作者课程老师修改的二次元头雕减面而来（make_template.py 生成）。
 
 **12-13 起默认用「老师模板变形法」**（headgen_template.py）：以老师雕好的头为模板，参数只驱动光滑变形，表面质量和老师原件一样；

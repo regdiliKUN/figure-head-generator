@@ -6,6 +6,8 @@
 
 ![新旧比較：各行の左 3 つが新方式（テンプレート変形）、右 3 つが旧方式（陰関数場）](docs/compare_new_old.jpg)
 
+**ダウンロード（Windows 64 ビット、Python 不要）**：[Releases](https://github.com/regdiliKUN/figure-head-generator/releases/latest) から `FigureHeadGenerator_v*_win64.zip` を取得し、解凍して `头雕生成器.exe` を実行。
+
 ## 仕組み（2026-12-13 以降）
 
 既定の方式は、手で造形したテンプレート頭部（`template_teacher.npz`。作者の授業の先生が修正したアニメ頭部の造形を減面したもの）を変形します。パラメーターは滑らかな空間変形だけを動かすので、表面の品質は元の造形そのままです。
